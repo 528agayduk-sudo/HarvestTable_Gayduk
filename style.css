@@ -1,0 +1,10 @@
+body {
+    background-color: #b47b41 ;
+    justify-content: center;
+    text-align: center;
+}
+.titlepage {
+    background-image: url(Frontimg.png);
+    width: 100%;
+    height: 5000px;
+}
