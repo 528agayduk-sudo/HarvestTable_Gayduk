@@ -12,36 +12,46 @@
 </head>
 <body>
   <div class="page">
-    <section class="hero">
-      <div class="hero-box">
+    <header class="hero row">
+      <div class="hero-box col-12">
         <h1>Harvest Table</h1>
         <p class="host">Hosted by Marlboro Neighbors Helping Neighbors</p>
+        <nav class="site-nav row" aria-label="Main navigation">
+          <a class="col-3" href="#information">Information</a>
+          <a class="col-3" href="#extra-information">Extra Information</a>
+          <a class="col-3" href="#schedule">Schedule</a>
+          <a class="col-3" href="#menu">Menu</a>
+        </nav>
       </div>
-    </section>
+    </header>
 
-    <section class="section information">
-      <h2 class="title">Information</h2>
-      <div class="grid">
-        <div class="card">
+    <main>
+    <section class="section row information" id="information">
+      <h2 class="title col-12">Information</h2>
+      <div class="grid row col-12">
+        <div class="card col-3">
           <h3>Tickets</h3>
           <p>Adults: $15</p>
           <p>Kids 4-12: $8</p>
           <p>Kids under 4: Free</p>
           <p>Family of 4: $40</p>
+          <button class="buy-button" type="button">Buy Tickets</button>
         </div>
-        <div class="card">
+        <div class="card col-3">
           <h3>Donate</h3>
           <p>$10: 20 meals</p>
           <p>$25: 50 meals</p>
           <p>$50: 100 meals</p>
+          <button class="buy-button" type="button">Donate</button>
         </div>
-        <div class="card">
+        <div class="card col-3">
           <h3>Location</h3>
           <p>Marlboro Recreation Center</p>
           <p>1996 Recreation Way</p>
           <p>Marlboro, NJ 07746</p>
+          <a class="buy-button" href="https://www.google.com/maps/search/?api=1&amp;query=Marlboro%20Recreation%20Center%201996%20Recreation%20Way%2C%20Marlboro%20Township%2C%20NJ%2007746" target="_blank" rel="noopener noreferrer">Google Maps</a>
         </div>
-        <div class="card">
+        <div class="card col-3">
           <h3>Date</h3>
           <p>Saturday, November 28, 2026</p>
           <p>3:00 PM - 7:00 PM</p>
@@ -49,23 +59,23 @@
       </div>
     </section>
 
-    <section class="section extra">
-      <h2 class="title">Extra Information</h2>
-      <div class="grid">
-        <div class="card">
+    <section class="section row extra" id="extra-information">
+      <h2 class="title col-12">Extra Information</h2>
+      <div class="grid row col-12">
+        <div class="card col-6">
           <h3>Parking</h3>
           <p>Free parking. Accessible entrance.</p>
         </div>
-        <div class="card">
+        <div class="card col-6">
           <h3>Contact Us!</h3>
           <p>harvesttable@example.org</p>
           <p>(732) 555-0148</p>
         </div>
-        <div class="card">
+        <div class="card col-6">
           <h3>Non-Profit</h3>
           <p>100% of all ticket and donation money goes towards Harvest Hands Food Bank of Monmouth.</p>
         </div>
-        <div class="card">
+        <div class="card col-6">
           <h3>Tickets &amp; Food Drive</h3>
           <p>Tickets due by Friday, November 20.</p>
           <p>Bring 3 canned goods and get $2 off each ticket.</p>
@@ -73,62 +83,79 @@
       </div>
     </section>
 
-    <section class="section schedule">
-      <h2 class="title">Schedule</h2>
-      <div class="grid">
-        <div class="card">
+    <section class="section row schedule" id="schedule">
+      <h2 class="title col-12">Schedule</h2>
+      <div class="grid row col-12">
+        <div class="card col-3">
           <h3>3:00 PM</h3>
           <p>Doors open</p>
           <p>Kids craft corner</p>
           <p>Pumpkin decorating</p>
           <p>Thankful Wall</p>
         </div>
-        <div class="card">
+        <div class="card col-3">
           <h3>4:30 PM</h3>
           <p>Dinner is served</p>
         </div>
-        <div class="card">
+        <div class="card col-3">
           <h3>6:00 PM</h3>
           <p>Pie contest</p>
           <p>Desserts</p>
         </div>
-        <div class="card">
+        <div class="card col-3">
           <h3>6:45 PM</h3>
           <p>Food bank thank-you</p>
           <p>Raffle</p>
         </div>
       </div>
+      <img class="schedule-filler" src="Leafpath.png" alt="">
     </section>
 
-    <section class="section menu-section">
-      <h2 class="title">Menu</h2>
-      <div class="menu">
-        <div class="menu-list">
+    <section class="section row menu-section" id="menu">
+      <h2 class="title col-4">Menu</h2>
+      <div class="menu row col-8">
+        <div class="menu-list col-8">
           <h3>Mains</h3>
-          <p>Roast turkey</p>
-          <p>Honey-glazed ham</p>
-          <p>Stuffed acorn squash (vegetarian)</p>
+          <ul>
+            <li>Roast turkey</li>
+            <li>Honey-glazed ham</li>
+            <li>Stuffed acorn squash (vegetarian)</li>
+          </ul>
           <h3>Sides</h3>
-          <p>Mashed potatoes</p>
-          <p>Stuffing</p>
-          <p>Mac &amp; cheese</p>
-          <p>Green beans</p>
-          <p>Cranberry sauce</p>
-          <p>Cornbread</p>
+          <ul>
+            <li>Mashed potatoes</li>
+            <li>Stuffing</li>
+            <li>Mac &amp; cheese</li>
+            <li>Green Beans</li>
+            <li>Cranberry Sauce</li>
+            <li>CornBread</li>
+          </ul>
           <h3>Desserts</h3>
-          <p>Pumpkin pie</p>
-          <p>Apple pie</p>
+          <ul>
+            <li>Pumpkin Pie</li>
+            <li>Apple Pie</li>
+          </ul>
           <h3>Drinks</h3>
-          <p>Warm apple cider</p>
-          <p>Water</p>
-          <p>Coffee</p>
+          <ul>
+            <li>Warm apple cider</li>
+            <li>Water</li>
+            <li>Coffee</li>
+          </ul>
         </div>
-        <div class="allergy">
-          <h3>Allergy Notice</h3>
+        <div class="allergy col-4">
+          <h3>Allergy<br>notice:</h3>
           <p>Let our staff know when you arrive.</p>
         </div>
       </div>
     </section>
+    </main>
+    <footer class="footer row">
+      <p class="footer-group col-6">Marlboro Neighbors Helping Neighbors</p>
+      <div class="footer-contact row col-6">
+        <a class="col-6" href="mailto:harvesttable@example.org">harvesttable@example.org</a>
+        <a class="col-6" href="tel:+17325550148">(732) 555-0148</a>
+      </div>
+    </footer>
   </div>
 </body>
 </html>
